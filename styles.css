@@ -1690,28 +1690,6 @@ footer {
     border-color: var(--accent);
 }
 
-/* Expertease credit */
-.ec-rule {
-    max-width: 1240px; margin: 0 auto;
-    border: none; border-top: 1px solid rgba(255,255,255,0.06);
-}
-.expertease-credit { padding: 16px 0 20px; }
-.ec-inner {
-    max-width: 1240px; margin: 0 auto;
-    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
-}
-.ec-copy { font-size: 11px; color: rgba(255,255,255,0.25); }
-.ec-divider { flex: 1; }
-.ec-brand {
-    display: flex; align-items: center; gap: 7px;
-    font-size: 11px; color: rgba(255,255,255,0.3);
-    transition: color 0.2s;
-}
-.ec-brand:hover { color: rgba(255,255,255,0.6); }
-.ec-label { letter-spacing: 0.5px; }
-.ec-logo { height: 18px; width: auto; opacity: 0.5; }
-.ec-name { font-weight: 600; }
-
 /* ===== DIRECTIONAL REVEALS ===== */
 [data-reveal-left] {
     opacity: 0; transform: translateX(-52px);
@@ -2049,8 +2027,6 @@ footer {
     .footer-brand-text .ftitle { font-size: 10px; }
     .footer-bottom { justify-content: center; }
     .footer-socials { justify-content: center; }
-    .ec-inner { justify-content: center; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
-    .ec-divider { display: none; }
 
     /* BACK TO TOP - centered floating button on mobile */
     .back-to-top {
@@ -2520,18 +2496,6 @@ footer {
     padding: 4px 8px;
 }
 .footer-logo-rect img { height: 100%; width: auto; object-fit: contain; max-height: 32px; display: block; }
-
-/* ===== EXPERTEASE - more discreet, no shimmer ===== */
-.expertease-credit::before { display: none !important; }
-.ec-name {
-    animation: none !important;
-    background: none !important;
-    -webkit-background-clip: unset !important;
-    background-clip: unset !important;
-    -webkit-text-fill-color: rgba(255,255,255,0.25) !important;
-    color: rgba(255,255,255,0.25) !important;
-}
-.expertease-credit { opacity: 0.55; }
 
 /* ===== SECTORS LEAD full width ===== */
 .sectors-lead { max-width: 100%; }
@@ -3837,3 +3801,7 @@ a.lang-btn { text-decoration: none; display: inline-block; }
     .nav-links > a, .nav-dd > a { font-size: 11px; letter-spacing: 0.4px; }
     .nav-links a.nav-cta { padding: 8px 12px; }
 }
+
+/* Υπογραφή Expertease: χρώμα υποσέλιδου, στο κινητό χώρος για το κουμπί επιστροφής */
+footer { --xsig-color: #fff; }
+@media (max-width: 860px) { footer { --xsig-pad: 8px 12px 52px; } }
