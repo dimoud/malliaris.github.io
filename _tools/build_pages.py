@@ -73,7 +73,7 @@ def head(p, pre, alt):
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="{pre}styles.css">
     <link rel="stylesheet" href="{pre}page.css">
-    <link rel="stylesheet" href="{pre}expertease-credit.css">
+    <link rel="stylesheet" href="{pre}selidio-credit.css">
 </head>'''
 
 
